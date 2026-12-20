@@ -178,7 +178,7 @@ def chat(data: QuestionRequest):
         for row in info_rows
     )
 
-    pdf_context = ""
+    pdf_context = get_pdf_context(question)
 
     history = list(reversed(history_rows))
 
