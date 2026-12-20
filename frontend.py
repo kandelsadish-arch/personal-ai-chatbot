@@ -34,12 +34,12 @@ def check_backend():
     try:
         response = requests.get(
             f"{API_URL}/",
-            timeout=5
+            timeout=20
         )
-
-        return response.status_code == 200
-
-    except requests.RequestException:
+        response.raise_for_status()
+        return True
+    except requests.RequestException as error:
+        print("Backend connection error:", error)
         return False
 
 
