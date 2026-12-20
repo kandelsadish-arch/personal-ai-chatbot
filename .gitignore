@@ -1,0 +1,23 @@
+
+# Virtual environments
+.venv/
+ven/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Personal database and private data
+personal.db
+personal_backup.db
+my_information.pdf
+personal.index
+personal_chunks.json
+
+# Temporary files
+*.log
+.DS_Store
