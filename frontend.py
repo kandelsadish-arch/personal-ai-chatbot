@@ -6,7 +6,7 @@ import requests
 # CONFIGURATION
 # --------------------------------------------------
 
-API_URL = "http://127.0.0.1:8080"
+API_URL = "https://personal-ai-chatbot-p06s.onrender.com"
 
 st.set_page_config(
     page_title="Sadish AI",
